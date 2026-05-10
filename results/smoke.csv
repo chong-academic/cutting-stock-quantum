@@ -1,0 +1,3 @@
+capacity,types,instance,lengths,demands,total_items,bins,pattern_count,high_fill_count,reduced_cost_count,raw_space,pattern_tuple_space,exact_pattern_tuple_space,pattern_success_count,raw_rounds_single_solution,pattern_rounds,round_improvement_est,count_skipped
+12,3,0,3 6 7,3 1 1,5,3,10,4,5,243,1000,1000,195,15.588457268119896,2.2645540682891916,6.88367634335026,False
+12,3,1,1 4 9,1 2 2,5,4,31,13,0,1024,923521,923521,,,,,True

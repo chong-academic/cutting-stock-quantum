@@ -1,0 +1,4 @@
+name,capacity,lengths,demands,incompat_edges
+toy_cut_1,10,4 7 9,4 2 2,0-2
+toy_cut_2,30,12 14 17,2 5 4,0-1;1-2
+toy_cut_3,50,7 10 25 31 34,3 2 2 1 1,0-4;1-3
